@@ -265,16 +265,33 @@ __tsutaeruMO.init({
 			<div class="s_unit s_unit__ipt">
 				<!-- キーワード検索ここから -->
 				<div id="search_keyword" class="s_sec">
-					<!-- Geniee AI検索ここから -->
-<form action="/search.html" method="get" class="gni_search_box keyword_search_box">
-<div class="gni_search_ttl"><label for="q" class="search_ttl">文章・キーワードでさがす</label></div>
+					<div class="box_search_rnw2026">
+
+<!-- Googleカスタム検索ここから -->
+<form action="/search.html" method="get" id="cse-search-box" name="cse-search-box" class="keyword_search_box">
+<input type="hidden" name="cx" value="009074005698489334280:wtufcjuz2e0">
+<input type="hidden" name="cof" value="FORID:11">
+<input type="hidden" name="ie" value="UTF-8">
+<label for="tmp_query" class="search_ttl">キーワードでさがす</label>
 <div class="search_ipt">
-<input type="text" name="q" id="q" value="" class="search_txt" placeholder="検索キーワード" aria-label="キーワード検索" maxlength="100">
-<input type="submit" name="gni_submit" id="gni_submit" class="search_btn" value="検索">
+<input type="text" name="q" id="tmp_query" class="search_txt" value="" aria-label="キーワード検索" maxlength="100">
+<input type="submit" name="sa" id="submit" class="search_btn" value="検索">
 </div>
-<p class="search_note">※生成AIによる概要文が表示されます。検索結果をより正確に表示したい場合はキーワードを入力してください。</p>
 </form>
-<!-- Geniee AI検索ここまで -->
+<script src="https://www.google.com/coop/cse/brand?form=cse-search-box"></script>
+<!-- Googleカスタム検索ここまで -->
+
+<!-- チャットボットここから -->
+<div class="search_chatbot_box">
+<div class="search_ttl">AIでさがす</div>
+<div class="search_btn">
+<a href="https://p8.govtech-express.com/webui/1649898790?survey=a1bQ800000U3AxiIAF" target="_blank" rel="noreferrer noopener">チャットで質問（生成AI）</a><span class="external_link_text">＜外部リンク＞</span>
+<p class="search_note note_pageid_translate">※生成AIは質問の仕方によっては誤った回答をすることがあります。回答の際に表示された参照リンクにアクセスし、回答が正確であるかどうかご確認ください。</p>
+</div>
+</div>
+<!-- チャットボットここまで -->
+
+</div>
 				</div>
 				<!-- キーワード検索ここまで -->
 				<!-- ページID検索ここから -->
@@ -727,5 +744,5 @@ __tsutaeruMO.init({
 <!-- AIレコメンドここまで -->
 <!-- -->
 
-<script type="text/javascript" src="/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=2&cb=521162411" async></script></body>
+<script type="text/javascript" src="/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=2&cb=1999760793" async></script></body>
 </html>
